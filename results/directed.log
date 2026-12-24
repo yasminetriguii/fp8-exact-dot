@@ -1,0 +1,34 @@
+# do sim/directed.do 
+# +incdir+rtl+tb
+# vsim -quiet tb_directed 
+# PASS D01   reset leaves output idle
+# INFO  latency from accepted last beat to sampled result = 5 cycles
+# PASS D02   1.0 * 1.0 through the pipeline
+# PASS D03   E4M3 1*1 = 1
+# PASS D04   E4M3 4*448^2 = 802816
+# PASS D05   E4M3 smallest subnormal squared = 2^-18
+# PASS D06   E4M3 code 0x78 is 256, not infinity
+# PASS D07   E5M2 smallest subnormal squared = 2^-32
+# PASS D08   E5M2 57344^2
+# PASS D09   big + tiny - big keeps the tiny term
+# PASS D10   1 + 2^-24 ties to even (down)
+# PASS D11   1 + 2^-23 + 2^-24 ties to even (up)
+# PASS D12   sticky bit 2^-32 breaks the tie
+# PASS D13   2 - 2^-24 rounds up with carry to 2
+# PASS D14   E4M3 negative NaN code
+# PASS D15   +inf propagates
+# PASS D16   -inf propagates
+# PASS D17   inf * 0 = NaN
+# PASS D18   inf - inf = NaN
+# PASS D19   -0 * 1 returns +0
+# PASS D20   -1 * 1 = -1
+# PASS D21   all 65,536 operand pairs x 2 formats x 4 lanes
+# PASS D22   10,699 worst-case beats fit, no overflow flag
+# PASS D23   10,700 worst-case beats raise overflow
+# PASS D24   negative direction overflows at 10,700 beats
+# PASS D25   mid-packet reset clears sum and special-value state
+# PASS D26   alternating formats under 70% back-pressure
+# PASS D27   2^40 + 2^16 + 2^-32: sticky from accumulator bit 0
+# SUMMARY directed: 27 passed, 0 failed, 524445 results checked, 557065 beats, 292 stalled cycles, 0 protocol errors
+# ** Note: $finish    : tb/tb_directed.sv(108)
+#    Time: 5577135 ns  Iteration: 1  Instance: /tb_directed
