@@ -1,0 +1,35 @@
+# do sim/probe.do 
+# ==== p_base 
+# vsim -onfinish stop -quiet work_probe.p_base 
+# BASE urandom=7 r=0.839453 w=10000000000000000000000000 pkgsens=1 sr=3fc00000
+# ** Note: $finish    : sim/probe/p_base.sv(6)
+#    Time: 2 ps  Iteration: 0  Instance: /p_base
+# Break in Module p_base at sim/probe/p_base.sv line 6
+# Stopped at sim/probe/p_base.sv line 6 
+# ==== p_sva 
+# ** Warning: sim/probe/p_sva.sv(2): (vlog-2186) SystemVerilog testbench feature
+# 
+# (randomization, coverage or assertion) detected in the design.
+# 
+# These features are only supported in Questasim.
+# 
+# ** Warning: sim/probe/p_sva.sv(1): (vlog-2186) SystemVerilog testbench feature
+# 
+# (randomization, coverage or assertion) detected in the design.
+# 
+# These features are only supported in Questasim.
+# 
+# vsim -onfinish stop -quiet work_probe.p_sva 
+# ** Warning: (vsim-8311) System Verilog assertions are supported only in Questasim.
+# 
+# ** Note: $finish    : sim/probe/p_sva.sv(3)
+#    Time: 52 ps  Iteration: 0  Instance: /p_sva
+# Break in Module p_sva at sim/probe/p_sva.sv line 3
+# Stopped at sim/probe/p_sva.sv line 3 
+# ==== p_cov 
+# vsim -onfinish stop -quiet work_probe.p_cov 
+# ** Error: Unable to checkout verification license - testbench generation feature (randomize, randcase, randsequence, covergroup) is only supported with QuestaSim.
+# 
+# 
+#         Region: /p_cov
+# Error loading design
