@@ -1,0 +1,124 @@
+# do sim/mutation.do 
+# +incdir+rtl+tb
+# ** Warning: rtl/fp8_dot.sv(58): (vlog-2583) [SVCHK] - Some checking for conflicts with always_comb and always_latch variables not yet supported. Run vopt to provide additional design-level checks.
+# 
+# ** Warning: rtl/fp8_dot.sv(59): (vlog-2583) [SVCHK] - Some checking for conflicts with always_comb and always_latch variables not yet supported. Run vopt to provide additional design-level checks.
+# 
+# ** Warning: rtl/fp8_dot.sv(60): (vlog-2583) [SVCHK] - Some checking for conflicts with always_comb and always_latch variables not yet supported. Run vopt to provide additional design-level checks.
+# 
+# ** Warning: rtl/fp8_dot.sv(61): (vlog-2583) [SVCHK] - Some checking for conflicts with always_comb and always_latch variables not yet supported. Run vopt to provide additional design-level checks.
+# 
+# ** Warning: rtl/fp8_dot.sv(62): (vlog-2583) [SVCHK] - Some checking for conflicts with always_comb and always_latch variables not yet supported. Run vopt to provide additional design-level checks.
+# 
+# ** Warning: rtl/fp8_dot.sv(63): (vlog-2583) [SVCHK] - Some checking for conflicts with always_comb and always_latch variables not yet supported. Run vopt to provide additional design-level checks.
+# 
+# ** Warning: rtl/fp8_dot.sv(64): (vlog-2583) [SVCHK] - Some checking for conflicts with always_comb and always_latch variables not yet supported. Run vopt to provide additional design-level checks.
+# 
+# vsim -quiet work_mut.tb_mutation 
+# fault  0  uniform    detected 0/20
+# fault  0  handshake  detected 0/20
+# fault  0  rationed   detected 0/20
+# fault  0  structured detected 0/20
+# fault  1  uniform    detected 20/20
+# fault  1  handshake  detected 20/20
+# fault  1  rationed   detected 20/20
+# fault  1  structured detected 20/20
+# fault  2  uniform    detected 20/20
+# fault  2  handshake  detected 20/20
+# fault  2  rationed   detected 20/20
+# fault  2  structured detected 20/20
+# fault  3  uniform    detected 20/20
+# fault  3  handshake  detected 20/20
+# fault  3  rationed   detected 3/20
+# fault  3  structured detected 20/20
+# fault  4  uniform    detected 20/20
+# fault  4  handshake  detected 20/20
+# fault  4  rationed   detected 20/20
+# fault  4  structured detected 20/20
+# fault  5  uniform    detected 20/20
+# fault  5  handshake  detected 20/20
+# fault  5  rationed   detected 9/20
+# fault  5  structured detected 20/20
+# fault  6  uniform    detected 12/20
+# fault  6  handshake  detected 6/20
+# fault  6  rationed   detected 0/20
+# fault  6  structured detected 20/20
+# fault  7  uniform    detected 20/20
+# fault  7  handshake  detected 20/20
+# fault  7  rationed   detected 0/20
+# fault  7  structured detected 19/20
+# fault  8  uniform    detected 20/20
+# fault  8  handshake  detected 20/20
+# fault  8  rationed   detected 17/20
+# fault  8  structured detected 20/20
+# fault  9  uniform    detected 20/20
+# fault  9  handshake  detected 20/20
+# fault  9  rationed   detected 20/20
+# fault  9  structured detected 20/20
+# fault 10  uniform    detected 20/20
+# fault 10  handshake  detected 20/20
+# fault 10  rationed   detected 20/20
+# fault 10  structured detected 20/20
+# fault 11  uniform    detected 20/20
+# fault 11  handshake  detected 20/20
+# fault 11  rationed   detected 20/20
+# fault 11  structured detected 20/20
+# fault 12  uniform    detected 0/20
+# fault 12  handshake  detected 0/20
+# fault 12  rationed   detected 0/20
+# fault 12  structured detected 20/20
+# fault 13  uniform    detected 20/20
+# fault 13  handshake  detected 20/20
+# fault 13  rationed   detected 20/20
+# fault 13  structured detected 20/20
+# fault 14  uniform    detected 0/20
+# fault 14  handshake  detected 0/20
+# fault 14  rationed   detected 0/20
+# fault 14  structured detected 20/20
+# fault 15  uniform    detected 20/20
+# fault 15  handshake  detected 20/20
+# fault 15  rationed   detected 20/20
+# fault 15  structured detected 20/20
+# fault 16  uniform    detected 20/20
+# fault 16  handshake  detected 20/20
+# fault 16  rationed   detected 20/20
+# fault 16  structured detected 20/20
+# fault 17  uniform    detected 20/20
+# fault 17  handshake  detected 20/20
+# fault 17  rationed   detected 20/20
+# fault 17  structured detected 20/20
+# fault 18  uniform    detected 0/20
+# fault 18  handshake  detected 0/20
+# fault 18  rationed   detected 0/20
+# fault 18  structured detected 0/20
+# fault 19  uniform    detected 2/20
+# fault 19  handshake  detected 2/20
+# fault 19  rationed   detected 5/20
+# fault 19  structured detected 8/20
+# fault 20  uniform    detected 20/20
+# fault 20  handshake  detected 20/20
+# fault 20  rationed   detected 20/20
+# fault 20  structured detected 20/20
+# fault 21  uniform    detected 0/20
+# fault 21  handshake  detected 20/20
+# fault 21  rationed   detected 20/20
+# fault 21  structured detected 20/20
+# fault 22  uniform    detected 0/20
+# fault 22  handshake  detected 20/20
+# fault 22  rationed   detected 20/20
+# fault 22  structured detected 20/20
+# fault 23  uniform    detected 0/20
+# fault 23  handshake  detected 20/20
+# fault 23  rationed   detected 20/20
+# fault 23  structured detected 20/20
+# fault 24  uniform    detected 20/20
+# fault 24  handshake  detected 20/20
+# fault 24  rationed   detected 20/20
+# fault 24  structured detected 20/20
+# fault 25  uniform    detected 0/20
+# fault 25  handshake  detected 0/20
+# fault 25  rationed   detected 0/20
+# fault 25  structured detected 0/20
+# SUMMARY mutation: false alarms on fault-free RTL = 0
+# ** Note: $finish    : tb/tb_mutation.sv(44)
+#    Time: 161036205 ns  Iteration: 1  Instance: /tb_mutation
