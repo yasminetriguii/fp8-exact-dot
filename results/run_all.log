@@ -1,0 +1,18 @@
+# do sim/run_all.do 
+# ---- directed 
+# SUMMARY directed: 27 passed, 0 failed, 524445 results checked, 557065 beats, 292 stalled cycles, 0 protocol errors 
+# ---- random 
+# coverage operand_cross  61/61 bins 
+# coverage rounding       6/6 bins 
+# coverage packet_beats   5/5 bins 
+# SUMMARY random: 1000057 beats, 109982 results checked, 0 mismatches, 26979 stalled cycles, 0 protocol errors 
+# ---- order 
+# STAGNATION sum of 4096 ones: exact=4096.0 fp32=4096.0 bf16=1024.0 
+# BOUND 152 of 440 vectors satisfied the 24-bit bound; 0 of those disagreed 
+# SUMMARY order: 2018304 beats, 7041 exact results checked, 0 mismatches 
+# ---- mutation 
+# SUMMARY mutation: false alarms on fault-free RTL = 0 
+# ---- closure 
+# uniform handshake rationed structured
+# file3082548
+# file41e6948
