@@ -1,0 +1,73 @@
+group,bin,hits
+operand_cross,E4M3:zero x zero,7265
+operand_cross,E4M3:zero x subnormal,849
+operand_cross,E4M3:zero x normal,14305
+operand_cross,E4M3:zero x max,115
+operand_cross,E4M3:zero x nan,65
+operand_cross,E4M3:subnormal x zero,800
+operand_cross,E4M3:subnormal x subnormal,7841
+operand_cross,E4M3:subnormal x normal,100296
+operand_cross,E4M3:subnormal x max,867
+operand_cross,E4M3:subnormal x nan,398
+operand_cross,E4M3:normal x zero,12608
+operand_cross,E4M3:normal x subnormal,87847
+operand_cross,E4M3:normal x normal,1481584
+operand_cross,E4M3:normal x max,12578
+operand_cross,E4M3:normal x nan,7244
+operand_cross,E4M3:max x zero,106
+operand_cross,E4M3:max x subnormal,726
+operand_cross,E4M3:max x normal,12454
+operand_cross,E4M3:max x max,244555
+operand_cross,E4M3:max x nan,77
+operand_cross,E4M3:nan x zero,232
+operand_cross,E4M3:nan x subnormal,466
+operand_cross,E4M3:nan x normal,7541
+operand_cross,E4M3:nan x max,57
+operand_cross,E4M3:nan x nan,56
+operand_cross,E5M2:zero x zero,7614
+operand_cross,E5M2:zero x subnormal,449
+operand_cross,E5M2:zero x normal,17074
+operand_cross,E5M2:zero x max,141
+operand_cross,E5M2:zero x inf,55
+operand_cross,E5M2:zero x nan,161
+operand_cross,E5M2:subnormal x zero,445
+operand_cross,E5M2:subnormal x subnormal,2258
+operand_cross,E5M2:subnormal x normal,50686
+operand_cross,E5M2:subnormal x max,396
+operand_cross,E5M2:subnormal x inf,182
+operand_cross,E5M2:subnormal x nan,515
+operand_cross,E5M2:normal x zero,12931
+operand_cross,E5M2:normal x subnormal,38826
+operand_cross,E5M2:normal x normal,1550187
+operand_cross,E5M2:normal x max,12897
+operand_cross,E5M2:normal x inf,7100
+operand_cross,E5M2:normal x nan,21758
+operand_cross,E5M2:max x zero,123
+operand_cross,E5M2:max x subnormal,312
+operand_cross,E5M2:max x normal,13070
+operand_cross,E5M2:max x max,229773
+operand_cross,E5M2:max x inf,61
+operand_cross,E5M2:max x nan,207
+operand_cross,E5M2:inf x zero,174
+operand_cross,E5M2:inf x subnormal,198
+operand_cross,E5M2:inf x normal,7727
+operand_cross,E5M2:inf x max,76
+operand_cross,E5M2:inf x inf,52
+operand_cross,E5M2:inf x nan,193
+operand_cross,E5M2:nan x zero,251
+operand_cross,E5M2:nan x subnormal,590
+operand_cross,E5M2:nan x normal,21915
+operand_cross,E5M2:nan x max,176
+operand_cross,E5M2:nan x inf,203
+operand_cross,E5M2:nan x nan,520
+rounding,exact,17353
+rounding,down,27545
+rounding,up,27181
+rounding,tie_to_even_down,1939
+rounding,tie_to_even_up,1638
+rounding,carry_out,10
+packet_beats,    1,10335
+packet_beats,  2-4,20585
+packet_beats, 5-16,77224
+packet_beats,17-42,1939
+packet_beats,43-64,1257
