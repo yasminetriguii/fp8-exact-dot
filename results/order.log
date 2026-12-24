@@ -1,0 +1,30 @@
+# do sim/order.do 
+# +incdir+rtl+tb
+# vsim -quiet tb_order 
+# STAGNATION sum of 4096 ones: exact=4096.0 fp32=4096.0 bf16=1024.0
+# length E4M3 sigma=1 n=64 done
+# length E5M2 sigma=1 n=64 done
+# length E4M3 sigma=1 n=256 done
+# length E5M2 sigma=1 n=256 done
+# length E4M3 sigma=1 n=1024 done
+# length E5M2 sigma=1 n=1024 done
+# length E4M3 sigma=1 n=4096 done
+# length E5M2 sigma=1 n=4096 done
+# scale E4M3 sigma=0.25 n=1024 done
+# scale E4M3 sigma=0.5 n=1024 done
+# scale E4M3 sigma=1 n=1024 done
+# scale E4M3 sigma=1.5 n=1024 done
+# scale E4M3 sigma=2 n=1024 done
+# scale E4M3 sigma=3 n=1024 done
+# scale E4M3 sigma=4 n=1024 done
+# scale E4M3 sigma=8 n=1024 done
+# scale E5M2 sigma=0.001 n=1024 done
+# scale E5M2 sigma=0.004 n=1024 done
+# scale E5M2 sigma=0.0156 n=1024 done
+# scale E5M2 sigma=0.0625 n=1024 done
+# scale E5M2 sigma=0.25 n=1024 done
+# scale E5M2 sigma=1 n=1024 done
+# BOUND 152 of 440 vectors satisfied the 24-bit bound; 0 of those disagreed
+# SUMMARY order: 2018304 beats, 7041 exact results checked, 0 mismatches
+# ** Note: $finish    : tb/tb_order.sv(100)
+#    Time: 20535125 ns  Iteration: 1  Instance: /tb_order
