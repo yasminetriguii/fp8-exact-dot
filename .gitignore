@@ -1,0 +1,7 @@
+work/
+work_mut/
+work_probe/
+transcript
+vsim.wlf
+_local_helpers.tcl
+PROGRESS.md
