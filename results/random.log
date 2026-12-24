@@ -1,0 +1,17 @@
+# do sim/random.do 
+# +incdir+rtl+tb
+# vsim -quiet tb_random 
+# uniform    250003 beats, running totals: 29457 results checked, 0 mismatches
+#            finite results 12069 of 29457 (rest masked by NaN/Inf)
+# handshake  250003 beats, running totals: 58201 results checked, 0 mismatches
+#            finite results 12117 of 29217 (rest masked by NaN/Inf)
+# rationed   250005 beats, running totals: 86841 results checked, 0 mismatches
+#            finite results 29090 of 29127 (rest masked by NaN/Inf)
+# structured 250046 beats, running totals: 109982 results checked, 0 mismatches
+#            finite results 22390 of 23539 (rest masked by NaN/Inf)
+# coverage operand_cross  61/61 bins
+# coverage rounding       6/6 bins
+# coverage packet_beats   5/5 bins
+# SUMMARY random: 1000057 beats, 109982 results checked, 0 mismatches, 26979 stalled cycles, 0 protocol errors
+# ** Note: $finish    : tb/tb_random.sv(64)
+#    Time: 12775295 ns  Iteration: 1  Instance: /tb_random
