@@ -1,0 +1,30 @@
+# do sim/closure.do 
+# vsim -quiet work_mut.tb_closure 
+# fault  0  long_tie -         overflow        -
+# fault  1  long_tie DETECTED  overflow        -
+# fault  2  long_tie -         overflow        -
+# fault  3  long_tie -         overflow        -
+# fault  4  long_tie -         overflow        -
+# fault  5  long_tie -         overflow        -
+# fault  6  long_tie -         overflow        -
+# fault  7  long_tie -         overflow        -
+# fault  8  long_tie -         overflow        -
+# fault  9  long_tie -         overflow        -
+# fault 10  long_tie -         overflow        -
+# fault 11  long_tie DETECTED  overflow DETECTED
+# fault 12  long_tie -         overflow DETECTED
+# fault 13  long_tie -         overflow        -
+# fault 14  long_tie DETECTED  overflow        -
+# fault 15  long_tie -         overflow        -
+# fault 16  long_tie -         overflow        -
+# fault 17  long_tie DETECTED  overflow        -
+# fault 18  long_tie DETECTED  overflow        -
+# fault 19  long_tie -         overflow        -
+# fault 20  long_tie -         overflow        -
+# fault 21  long_tie -         overflow        -
+# fault 22  long_tie -         overflow        -
+# fault 23  long_tie -         overflow        -
+# fault 24  long_tie -         overflow        -
+# fault 25  long_tie -         overflow DETECTED
+# ** Note: $finish    : tb/tb_closure.sv(37)
+#    Time: 2857655 ns  Iteration: 1  Instance: /tb_closure
